@@ -1,0 +1,647 @@
+{
+  "assets": [
+    {
+      "id": "polyhaven:texture:forrest_ground_01",
+      "name": "Forest Ground 01",
+      "author": "Rob Tuytel / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/forrest_ground_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_diff_1k.jpg",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "3dd6875cb3908e022a3c45ebbffa5e84c670ff2691fbbb6dc9ea4bff88523800",
+          "bytes": 833711
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "32528a7cdee962cc0b248ee4023a74d0df175737ea90e1eb425122351e0bdab4",
+          "bytes": 1428763
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "22eb09a2ed951377f339c08be9f1665f0db7391ed9ba0b0e91e55aea2dbef315",
+          "bytes": 296969
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/tex/ground",
+      "files": [
+        "forrest_ground_01_arm_1k.jpg",
+        "forrest_ground_01_diff_1k.jpg",
+        "forrest_ground_01_nor_gl_1k.jpg"
+      ],
+      "bytes": 2559443,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:texture:weathered_brown_planks",
+      "name": "Weathered Brown Planks",
+      "author": "Dimitrios Savva, Rico Cilliers / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/weathered_brown_planks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "94833feda44e025a9139f7b5723ea84e4f0258d3b54939a79e1013c133085e29",
+          "bytes": 226049
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "8d38f02f121c0e58eaedc19cd668faea21381ae3ff4d5332cd90de75e6683393",
+          "bytes": 223250
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "a428a3a6f89f7bb5c945c9668f2ac6ec268736fda7a4a421fd3ec80d3946929c",
+          "bytes": 204214
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/tex/floor",
+      "files": [
+        "weathered_brown_planks_arm_1k.jpg",
+        "weathered_brown_planks_diff_1k.jpg",
+        "weathered_brown_planks_nor_gl_1k.jpg"
+      ],
+      "bytes": 653513,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:texture:white_rough_plaster",
+      "name": "White Rough Plaster",
+      "author": "Rob Tuytel / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/white_rough_plaster",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_diff_1k.jpg",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "8de3dbca955bc3c719863015b6542326d76e2004c5d4a1f60928525a2031a71a",
+          "bytes": 726568
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "29420864bc82c81d0ca0f23420ddc669ad2ab74b6dd2fb6a2c93db4f315a033d",
+          "bytes": 814762
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "76fecb90505f14378ae6230e76d47f0162577acd0cf8ffd2ce68d4eb05c46b4b",
+          "bytes": 161450
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/tex/plaster",
+      "files": [
+        "white_rough_plaster_arm_1k.jpg",
+        "white_rough_plaster_diff_1k.jpg",
+        "white_rough_plaster_nor_gl_1k.jpg"
+      ],
+      "bytes": 1702780,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:texture:weathered_planks",
+      "name": "Weathered Planks",
+      "author": "Dario Barresi, Dimitrios Savva / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/weathered_planks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_planks/weathered_planks_diff_1k.jpg",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_planks/weathered_planks_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+          "bytes": 599581
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_planks/weathered_planks_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+          "bytes": 681552
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_planks/weathered_planks_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+          "bytes": 528272
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/tex/planks",
+      "files": [
+        "weathered_planks_arm_1k.jpg",
+        "weathered_planks_diff_1k.jpg",
+        "weathered_planks_nor_gl_1k.jpg"
+      ],
+      "bytes": 1809405,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:texture:bark_brown_02",
+      "name": "Bark Brown 02",
+      "author": "Rob Tuytel / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/bark_brown_02",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "920fa0bed0c9d78c1d530e99795113afd532d7db746de440f4a85d7c83ed0f1a",
+          "bytes": 659592
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "0d5e691e8ad8bcd093a3587887fda2a6b4a948b5708a4f256f7919584c6eb857",
+          "bytes": 1015623
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "6bd86d37b3b9b40cc30a4b661e382ec41fa7463a8b1144ff44708b19fa675af1",
+          "bytes": 232742
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/tex/bark",
+      "files": [
+        "bark_brown_02_arm_1k.jpg",
+        "bark_brown_02_diff_1k.jpg",
+        "bark_brown_02_nor_gl_1k.jpg"
+      ],
+      "bytes": 1907957,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:model:vintage_wooden_drawer_01",
+      "name": "Vintage Wooden Drawer 01",
+      "author": "James Ray Cock / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_1k.gltf",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_1k.gltf",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "4080ecdac2228759dd41a5d5705b984f993bbf6b0f66570824a9dcbbeaa49e51",
+          "bytes": 11781
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "8962f1c546dc71eecc691d772b68fd28659faa537f766e959eaf39ad43d8e905",
+          "bytes": 543379
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "c911ab368803c5510d0bbfbbbfc7e0047c25895da8169dd8c6c0e98b12699c2f",
+          "bytes": 658616
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "c0fd94c348869693e5f62369c2ce5ad9a643c61ed846161044b33be6a4088faa",
+          "bytes": 685803
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_wooden_drawer_01/vintage_wooden_drawer_01.bin",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "1c9982901f1ad4f4bb431b239f893e6fbf7953d9f16a1369e418554c7f0fbd89",
+          "bytes": 187680
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/props/drawer",
+      "files": [
+        "textures/vintage_wooden_drawer_01_arm_1k.jpg",
+        "textures/vintage_wooden_drawer_01_diff_1k.jpg",
+        "textures/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+        "vintage_wooden_drawer_01.bin",
+        "vintage_wooden_drawer_01_1k.gltf"
+      ],
+      "bytes": 2087259,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:model:painted_wooden_chair_01",
+      "name": "Painted Wooden Chair 01",
+      "author": "Kuutti Siitonen / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/painted_wooden_chair_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "34f55ebe1851b89c045dc62d4461c848de3b93c0668e752a2b5f6cbed2d91a5e",
+          "bytes": 2785
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "de67d1f8a0318616a7ee769cbe5c513301c2b25056542d011bb4359498f9e25d",
+          "bytes": 168040
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "27301c3ac6a7daf9e0ba418ec85feaa44cc898e61d048211bca57133f22e1807",
+          "bytes": 140110
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/painted_wooden_chair_01/painted_wooden_chair_01.bin",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "eaf952048db1e770c45898049b8abe28deb83d3dbbaad81d5e7e43e22a322295",
+          "bytes": 37112
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e",
+          "bytes": 144503
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/props/chair",
+      "files": [
+        "painted_wooden_chair_01.bin",
+        "painted_wooden_chair_01_1k.gltf",
+        "textures/painted_wooden_chair_01_arm_1k.jpg",
+        "textures/painted_wooden_chair_01_diff_1k.jpg",
+        "textures/painted_wooden_chair_01_nor_gl_1k.jpg"
+      ],
+      "bytes": 492550,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:model:WoodenTable_01",
+      "name": "Wooden Table 01",
+      "author": "Ethan Place / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/WoodenTable_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenTable_01/WoodenTable_01_1k.gltf",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenTable_01/WoodenTable_01_1k.gltf",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "413804e054055c397b4cfbd0916027097d2a20853b165b533007a46d131e1d17",
+          "bytes": 2688
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WoodenTable_01/WoodenTable_01.bin",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "1083a3442969d27e18e6a7a454bc164407439e3908bf8f17f5fb24d58cd0172e",
+          "bytes": 42064
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_01/WoodenTable_01_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "330655534ea1fc7c7387b5d2ba5ca3231711a9fa680b980933a3a9c82cdb1c67",
+          "bytes": 151350
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_01/WoodenTable_01_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "9535de577ad6b64deb68457af14240dd9b6d82143da0b6d2bf337660ebd855f3",
+          "bytes": 160147
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_01/WoodenTable_01_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "ad876f814215006d35f74670d4fc14a9f6eab386a9307764521449464a1cd6ef",
+          "bytes": 198099
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/props/table",
+      "files": [
+        "WoodenTable_01.bin",
+        "WoodenTable_01_1k.gltf",
+        "textures/WoodenTable_01_arm_1k.jpg",
+        "textures/WoodenTable_01_diff_1k.jpg",
+        "textures/WoodenTable_01_nor_gl_1k.jpg"
+      ],
+      "bytes": 554348,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:model:wine_barrel_01",
+      "name": "Wine Barrel 01",
+      "author": "James Ray Cock / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/wine_barrel_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wine_barrel_01/wine_barrel_01_1k.gltf",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wine_barrel_01/wine_barrel_01_1k.gltf",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "503d3339677217c3241a3cdbc1c803ed1eb82d1a48f51436d1545ec5745ae8d8",
+          "bytes": 6673
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wine_barrel_01/wine_barrel_01.bin",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "d827c31afed824b923ea9168462c93ab3ad3a88c4a68b155bd35efb1a02cbf00",
+          "bytes": 385912
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_barrel_01/wine_barrel_01_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "6bea25b4fadda0636b6b7e46e0cc15153eda21ef62c823d5ee2e06a5a7589214",
+          "bytes": 195980
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_barrel_01/wine_barrel_01_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "be658e1389dbe8669e847b8fc7df8affdce46d6582f01ac701555b6446a40b9d",
+          "bytes": 172531
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_barrel_01/wine_barrel_01_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "86cdb0729b44d1687c75d895e6d0ef650f7580d70f3bcb52bce6fedc5fd79b6f",
+          "bytes": 163587
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/props/barrel",
+      "files": [
+        "textures/wine_barrel_01_arm_1k.jpg",
+        "textures/wine_barrel_01_diff_1k.jpg",
+        "textures/wine_barrel_01_nor_gl_1k.jpg",
+        "wine_barrel_01.bin",
+        "wine_barrel_01_1k.gltf"
+      ],
+      "bytes": 924683,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:model:vintage_day_bed",
+      "name": "Vintage Day Bed",
+      "author": "Aron Łyczek / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/vintage_day_bed",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_day_bed/vintage_day_bed_1k.gltf",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_day_bed/vintage_day_bed_1k.gltf",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "fb255992b6e651de9709b17c083a14b405e99cbc26774b31bf252e38cf9287fb",
+          "bytes": 2791
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "2902f47f4778fce0667c2a1dbff7e2e861a0aed475668ea3fce8a485487598eb",
+          "bytes": 856688
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "78b7036a3254c780052b87ac962ac6ba212501821af03c56faa2d7a9ccb955ce",
+          "bytes": 807128
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "b60e71c345fc1d16396a94a133390b4cdde5c05a38ebaadf2f5dc96be2895b11",
+          "bytes": 678880
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_day_bed/vintage_day_bed.bin",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "08172858c3f9d4225780013e4e9afd01bb9db42e17001fc6c790a183227ecf07",
+          "bytes": 80292
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/props/bed",
+      "files": [
+        "textures/vintage_day_bed_arm_1k.jpg",
+        "textures/vintage_day_bed_diff_1k.jpg",
+        "textures/vintage_day_bed_nor_gl_1k.jpg",
+        "vintage_day_bed.bin",
+        "vintage_day_bed_1k.gltf"
+      ],
+      "bytes": 2425779,
+      "converted_from": {}
+    },
+    {
+      "id": "polyhaven:model:wooden_lantern_01",
+      "name": "Wooden Lantern 01",
+      "author": "James Ray Cock / Poly Haven",
+      "licence": "CC0 1.0",
+      "source_page": "https://polyhaven.com/a/wooden_lantern_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_lantern_01/wooden_lantern_01_1k.gltf",
+      "final_host": "dl.polyhaven.org",
+      "downloads": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_lantern_01/wooden_lantern_01_1k.gltf",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "2380275a5c90bf3442c426f3363e826e6b1ceff12a7e65f83b03cc8fac70a099",
+          "bytes": 9540
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "06a7d3bb7342b5aa96d8c22d46883153df8948b59cab26e19f0e91ba82dba9ef",
+          "bytes": 747945
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "5a346e7e3335e9502eb4e25178d16ba29ae49786b75853d7bd36b386edf7a30d",
+          "bytes": 712250
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_glass_nor_gl_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "0aaab86f76172aeb7ccfa5f5c7f047f616726e6b3ce6636e162caf633f173c0a",
+          "bytes": 216436
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_glass_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "2d549dde55d65c690872f148581d81b3468100e8a0eb22847f31273e47d8f1fb",
+          "bytes": 561615
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_arm_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "6bbe63887f60d20445df75dcaef75653b86cb47fe9e139baab717de542cab429",
+          "bytes": 842111
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_glass_diff_1k.jpg",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "1bfced8c9470ea01e73085439e8cee0c44c8ee8199b806a22cc4f2434ae2f151",
+          "bytes": 410747
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_lantern_01/wooden_lantern_01.bin",
+          "final_host": "dl.polyhaven.org",
+          "sha256": "65c6b1a776c66d4170dab3657f0809b1a8a88219507589d6c9aad70ffbe687a3",
+          "bytes": 268136
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/props/lantern",
+      "files": [
+        "textures/wooden_lantern_01_arm_1k.jpg",
+        "textures/wooden_lantern_01_diff_1k.jpg",
+        "textures/wooden_lantern_01_glass_arm_1k.jpg",
+        "textures/wooden_lantern_01_glass_diff_1k.jpg",
+        "textures/wooden_lantern_01_glass_nor_gl_1k.jpg",
+        "textures/wooden_lantern_01_nor_gl_1k.jpg",
+        "wooden_lantern_01.bin",
+        "wooden_lantern_01_1k.gltf"
+      ],
+      "bytes": 3768780,
+      "converted_from": {}
+    },
+    {
+      "name": "step_wood.mp3",
+      "path": "assets/audio/step_wood.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 15716
+    },
+    {
+      "name": "step_leaves.mp3",
+      "path": "assets/audio/step_leaves.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 15716
+    },
+    {
+      "name": "door_open.mp3",
+      "path": "assets/audio/door_open.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 40167
+    },
+    {
+      "name": "door_close.mp3",
+      "path": "assets/audio/door_close.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 25747
+    },
+    {
+      "name": "scream.mp3",
+      "path": "assets/audio/scream.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 58975
+    },
+    {
+      "name": "breath.mp3",
+      "path": "assets/audio/breath.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 121669
+    },
+    {
+      "name": "attack.mp3",
+      "path": "assets/audio/attack.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 30136
+    },
+    {
+      "name": "jumpscare.mp3",
+      "path": "assets/audio/jumpscare.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 54586
+    },
+    {
+      "name": "heartbeat.mp3",
+      "path": "assets/audio/heartbeat.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 73394
+    },
+    {
+      "name": "ambience.mp3",
+      "path": "assets/audio/ambience.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 433884
+    },
+    {
+      "name": "house_creak.mp3",
+      "path": "assets/audio/house_creak.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 73394
+    },
+    {
+      "name": "click.mp3",
+      "path": "assets/audio/click.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 13208
+    },
+    {
+      "name": "glass.mp3",
+      "path": "assets/audio/glass.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 25747
+    },
+    {
+      "name": "pickup.mp3",
+      "path": "assets/audio/pickup.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 20732
+    },
+    {
+      "name": "generator.mp3",
+      "path": "assets/audio/generator.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 97845
+    }
+  ]
+}
